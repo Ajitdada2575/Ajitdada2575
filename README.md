@@ -1,5 +1,10 @@
 ## Hi there 👋
+I’m Ajitdada Gharge, a B.Tech student passionate about building impactful software solutions. I focus on full-stack web development and competitive programming.
 
+Currently working on scalable MERN stack applications while sharpening my DSA skills.
+
+Tech Stack: C++, Java, JavaScript, React, Node.js, MongoDB
+Reach me at:Linkdin
 <!--
 **Ajitdada2575/Ajitdada2575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
